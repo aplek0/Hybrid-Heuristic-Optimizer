@@ -1,0 +1,14 @@
+{
+  "name": "easy_time_reuse",
+  "yard": {
+    "width": 14,
+    "height": 8
+  },
+  "blocks": [
+    { "id": "A01", "width": 6, "height": 4, "start": 0, "end": 3, "deadline": 3, "ready": 0, "rotatable": true, "priority": 1.0 },
+    { "id": "A02", "width": 6, "height": 4, "start": 3, "end": 6, "deadline": 6, "ready": 3, "rotatable": true, "priority": 1.0 },
+    { "id": "A03", "width": 5, "height": 3, "start": 1, "end": 5, "deadline": 5, "ready": 1, "rotatable": true, "priority": 0.9 },
+    { "id": "A04", "width": 4, "height": 3, "start": 5, "end": 8, "deadline": 8, "ready": 5, "rotatable": true, "priority": 0.8 },
+    { "id": "A05", "width": 3, "height": 3, "start": 0, "end": 2, "deadline": 2, "ready": 0, "rotatable": false, "priority": 0.7 }
+  ]
+}

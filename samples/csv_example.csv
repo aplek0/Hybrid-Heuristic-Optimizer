@@ -1,0 +1,6 @@
+yard_width,yard_height,id,width,height,start,end,deadline,ready,rotatable,priority
+16,9,C01,7,4,0,4,4,0,true,1.2
+16,9,C02,5,5,1,5,5,1,true,1.0
+16,9,C03,6,3,3,7,7,3,true,1.1
+16,9,C04,4,4,5,9,9,5,false,0.8
+16,9,C05,8,2,6,10,10,6,true,0.9

@@ -1,0 +1,12 @@
+[project]
+name = "grand-shipyard-puzzle-optimizer"
+version = "1.0.0"
+description = "Hybrid heuristic optimizer for spatial-time shipyard block allocation."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

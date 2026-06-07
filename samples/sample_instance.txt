@@ -1,0 +1,9 @@
+# yard_width yard_height block_count
+20 12 6
+# id width height start end deadline ready rotatable priority
+T01 8 4 0 4 4 0 1 1.2
+T02 6 5 1 5 5 1 1 1.0
+T03 5 4 2 6 6 2 1 1.1
+T04 10 3 4 8 8 4 1 1.3
+T05 4 4 0 3 3 0 0 0.8
+T06 7 3 5 9 9 5 1 1.0

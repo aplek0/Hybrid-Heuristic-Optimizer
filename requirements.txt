@@ -1,0 +1,2 @@
+# Runtime dependencies
+# The solver and GUI use only the Python standard library.

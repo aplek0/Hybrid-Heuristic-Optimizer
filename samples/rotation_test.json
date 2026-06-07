@@ -1,0 +1,14 @@
+{
+  "name": "rotation_test",
+  "yard": {
+    "width": 12,
+    "height": 9
+  },
+  "blocks": [
+    { "id": "R01", "width": 9, "height": 3, "start": 0, "end": 4, "deadline": 4, "ready": 0, "rotatable": true, "priority": 1.0 },
+    { "id": "R02", "width": 8, "height": 4, "start": 0, "end": 4, "deadline": 4, "ready": 0, "rotatable": true, "priority": 1.2 },
+    { "id": "R03", "width": 7, "height": 3, "start": 4, "end": 8, "deadline": 8, "ready": 4, "rotatable": true, "priority": 1.0 },
+    { "id": "R04", "width": 4, "height": 4, "start": 2, "end": 6, "deadline": 6, "ready": 2, "rotatable": false, "priority": 0.8 },
+    { "id": "R05", "width": 5, "height": 2, "start": 6, "end": 9, "deadline": 9, "ready": 6, "rotatable": true, "priority": 0.7 }
+  ]
+}

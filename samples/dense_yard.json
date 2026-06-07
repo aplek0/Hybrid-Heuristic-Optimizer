@@ -1,0 +1,17 @@
+{
+  "name": "dense_yard",
+  "yard": {
+    "width": 18,
+    "height": 10
+  },
+  "blocks": [
+    { "id": "D01", "width": 8, "height": 5, "start": 0, "end": 6, "deadline": 6, "ready": 0, "rotatable": true, "priority": 1.4 },
+    { "id": "D02", "width": 7, "height": 4, "start": 0, "end": 5, "deadline": 5, "ready": 0, "rotatable": true, "priority": 1.2 },
+    { "id": "D03", "width": 6, "height": 4, "start": 1, "end": 7, "deadline": 7, "ready": 1, "rotatable": true, "priority": 1.1 },
+    { "id": "D04", "width": 5, "height": 5, "start": 2, "end": 8, "deadline": 8, "ready": 2, "rotatable": true, "priority": 1.0 },
+    { "id": "D05", "width": 9, "height": 3, "start": 5, "end": 10, "deadline": 10, "ready": 5, "rotatable": true, "priority": 1.3 },
+    { "id": "D06", "width": 4, "height": 4, "start": 6, "end": 11, "deadline": 11, "ready": 6, "rotatable": false, "priority": 0.8 },
+    { "id": "D07", "width": 5, "height": 3, "start": 7, "end": 12, "deadline": 12, "ready": 7, "rotatable": true, "priority": 0.9 },
+    { "id": "D08", "width": 3, "height": 6, "start": 3, "end": 9, "deadline": 9, "ready": 3, "rotatable": true, "priority": 0.9 }
+  ]
+}
